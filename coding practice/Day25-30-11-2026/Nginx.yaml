@@ -1,4 +1,3 @@
----
 - name: Install Nginx on Pathnex server
   hosts: all
   become: yes
@@ -8,6 +7,3 @@
       yum:
         name: nginx
         state: present
-
-
-  
